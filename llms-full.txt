@@ -16,6 +16,7 @@
 7. [Contact Channels & Regional Flagship Office](#7-contact-channels--regional-flagship-office)
     - [Gurugram & Delhi NCR Flagship Desk](#gurugram--delhi-ncr-flagship-desk)
 8. [Market Insights & Educational Articles](#8-market-insights--educational-articles)
+    - [How to Choose the Right Mutual Fund: 7 Things Beyond Past Returns](#how-to-choose-the-right-mutual-fund-7-things-beyond-past-returns)
     - [How to Start a SIP in India: ₹500, KYC and Your First Installment](#how-to-start-a-sip-in-india-500-kyc-and-your-first-installment)
     - [SIP vs Lumpsum: Which Suits You Best?](#sip-vs-lumpsum-which-suits-you-best)
 9. [Regulatory Disclosures & Complaint Mechanisms](#9-regulatory-disclosures--complaint-mechanisms)
@@ -188,6 +189,29 @@ Ace Capital recruits quantitative researchers, high-frequency systems engineers,
 ---
 
 ## 8. Market Insights & Educational Articles
+
+### How to Choose the Right Mutual Fund: 7 Things Beyond Past Returns
+
+- **Article URL:** [https://acecapitalenterprise.com/blogs/how-to-choose-right-mutual-fund](https://acecapitalenterprise.com/blogs/how-to-choose-right-mutual-fund)
+
+A comprehensive guide explaining why selecting funds solely on 1-year or 3-year trailing returns leads to buying high and selling low, and detailing the 7 foundational criteria for choosing the right mutual fund:
+
+1. **Why Past Returns Alone Mislead:**
+   - *Point-to-Point Illusion:* Trailing CAGR is heavily skewed by arbitrary start/end dates. A single outlier year can artificially inflate a 3-year or 5-year return.
+   - *Mean Reversion Cycle:* Top quartile schemes frequently rotate to the bottom quartile as macroeconomic and sector trends change.
+   - *Hidden Risk Taking:* High returns often mask extreme portfolio concentration, leverage, or illiquid small-cap bets that plunge during market corrections.
+   - *Category Distortions:* Comparing small-cap schemes with flexi-cap or hybrid funds is an invalid risk comparison.
+
+2. **The 7 Evaluation Factors:**
+   - **Factor 1: Goal & Investment Horizon:** Mapping life milestones to asset classes: Overnight/Liquid (< 1 year), Arbitrage/Ultra-Short (1–3 years), Balanced Advantage/Multi-Asset (3–5 years), Large & Mid Cap / Flexi Cap (5–7 years), and Mid/Small Cap (7–10+ years).
+   - **Factor 2: Risk Tolerance & Ratios:** Evaluating volatility metrics: Standard Deviation, Beta, Sharpe Ratio, Sortino Ratio (isolating downside risk), and Downside Capture Ratio (< 80% target for capital preservation).
+   - **Factor 3: Total Cost, Plan Structure & Portfolio Churn:** Evaluating net returns (all published mutual fund returns are net of TER) alongside management quality and advisory support. Difference between self-directed Direct plans and distributor-advised Regular plans (ARN-113576). Portfolio Turnover Ratio (PTR) transaction drag.
+   - **Factor 4: Consistency Across Cycles:** Replacing trailing CAGR with 3-year and 5-year **Rolling Returns** across 10 years. Benchmark outperformance test (> 75–80% of rolling periods) and persistent rolling Alpha generation.
+   - **Factor 5: Portfolio Quality & Overlap:** Top 10 stock concentration (concentrated 40–55% vs diversified 25–35%), mandate style drift, and the retail epidemic of portfolio overlap (holding 15 funds with 60–75% identical stock holdings across AMCs). Consolidated Account Statement (CAS) audit recommendations.
+   - **Factor 6: Fund House Pedigree & Manager Tenure:** Process-driven vs star-manager dependent AMCs. AUM size dynamics (large AUM is beneficial for large-cap/liquid funds, but a severe handicap for illiquid small-caps). Manager tenure (> 3–5 years across market cycles).
+   - **Factor 7: Taxation, Exit Loads & Liquidity:** Finance Act 2024 taxation rules: Equity STCG at 20%, LTCG at 12.5% above ₹1.25L exemption; Debt funds taxed at marginal income slab; FIFO rule for SIP installments. Exit load windows (typically 1% within 1 year; 3-year lock-in for ELSS). Settlement cycles (T+2 Equity, T+1 Debt).
+
+3. **5-Step Selection Framework:** Define Goal & Horizon → Select Category → Filter by Rolling Returns & Downside Capture → Check Portfolio Turnover & Overlap → Execute via SIP / STP.
 
 ### How to Start a SIP in India: ₹500, KYC and Your First Installment
 

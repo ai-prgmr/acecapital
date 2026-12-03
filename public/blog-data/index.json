@@ -1,5 +1,19 @@
 [
   {
+    "slug": "how-to-choose-right-mutual-fund",
+    "title": "How to Choose the Right Mutual Fund: 7 Things Beyond Past Returns",
+    "seoTitle": "How to Choose Right Mutual Funds: 7 Rules | Ace Capital",
+    "seoDescription": "Learn how to choose the right mutual fund in India beyond past returns. Compare goals, risk, expense ratios, rolling returns, overlap, and taxes.",
+    "category": "Mutual Funds",
+    "date": "November 30, 2026",
+    "readTime": "11 min read",
+    "summary": "Selecting mutual funds based only on past 1-year or 3-year returns is a costly trap. Learn the 7 critical factors that actually determine long-term investment success.",
+    "author": "Ace Capital Enterprise",
+    "image": "/blog-how-to-choose-mutual-fund.png",
+    "published": true,
+    "order": 1
+  },
+  {
     "slug": "sip-vs-lumpsum-which-suits-you",
     "title": "SIP vs Lumpsum: Which Mutual Fund Investment Suits You?",
     "seoTitle": "SIP vs Lumpsum: Which Suits You Best? | Ace Capital",
@@ -11,7 +25,7 @@
     "author": "Ace Capital Enterprise",
     "image": "/blog-sip-vs-lumpsum.jpg",
     "published": true,
-    "order": 1
+    "order": 2
   },
   {
     "slug": "how-to-start-sip",
@@ -19,12 +33,12 @@
     "seoTitle": "How to Start a SIP in India with ₹500 | Ace Capital",
     "seoDescription": "Learn how to start a SIP with ₹500 in India. A complete step-by-step beginner guide covering online KYC, AMFI verification, and direct vs regular funds.",
     "category": "Mutual Funds",
-    "date": "October 19, 2026",
+    "date": "October 22, 2026",
     "readTime": "8 min read",
     "summary": "You do not need a big salary to start investing. Learn how SIPs work, what documents you need for KYC, and how to make your first ₹500 investment in India.",
-    "author": "Ace Capital",
+    "author": "Ace Capital Enterprise",
     "image": "/blog-sip.png",
     "published": true,
-    "order": 2
+    "order": 3
   }
 ]

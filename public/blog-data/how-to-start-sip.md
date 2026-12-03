@@ -10,7 +10,7 @@ summary: "You do not need a big salary to start investing. Learn how SIPs work, 
 author: "Ace Capital Enterprise"
 image: "/blog-sip.png"
 published: true
-order: 1
+order: 3
 ---
 
 > "You do not need a big salary to start investing. You need a plan, a little patience, and the willingness to begin."
