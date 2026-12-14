@@ -23,7 +23,7 @@ If this sounds familiar, you are not alone. Many people put off investing becaus
 
 The good news is that you can start a **Systematic Investment Plan (SIP)** with as little as **₹500** in eligible [mutual fund schemes](/screener). You do not have to figure everything out on day one. Let us understand how SIPs work, what documents you need, and how to make your first investment in India.
 
-## 1. What Exactly Is a SIP?
+## What Exactly Is a SIP?
 
 Think of a SIP as a monthly subscription to your financial future. Instead of investing a large amount at once, you invest a fixed sum at regular intervals, usually every month. The money is used to purchase units of a mutual fund scheme.
 
@@ -51,7 +51,7 @@ Compounding means your investment returns can generate returns of their own over
 
 Regular investing gives your money more time to compound. You do not have to wait until you earn a large salary to build the discipline of investing. If you want to evaluate how different fund categories have performed across market cycles, you can analyze live NAVs on our [Mutual Fund ACE Screener](/screener).
 
-## 2. Before You Begin: Get Your KYC Done
+## Before You Begin: Get Your KYC Done
 
 You may have come across the term KYC while opening a bank account or using a financial service. KYC stands for **Know Your Customer**. It is a mandatory regulatory process used to verify your identity and address before you invest. The process is now almost completely digital, so you do not need to visit an office or submit stacks of physical papers.
 
@@ -71,7 +71,7 @@ If your KYC is already registered and verified with CVL, KRA, or CAMS, you do no
 
 > **Pro Tip:** Ensure your name, date of birth, PAN details, and bank account match your official identity documents exactly. Minor discrepancies often cause unnecessary onboarding delays.
 
-## 3. How to Start Your First SIP: A Step-by-Step Guide
+## How to Start Your First SIP: A Step-by-Step Guide
 
 Once your documents are in place, making your first investment takes just five simple steps:
 
@@ -111,7 +111,7 @@ A bank mandate (NACH / e-Mandate) authorizes your bank to transfer your schedule
 
 *Note:* Setting up a mandate and making your first investment payment are distinct steps on some portals. Always verify that your initial installment was processed successfully and keep sufficient balance on subsequent dates.
 
-## 4. What Should You Remember Before Starting?
+## What Should You Remember Before Starting?
 
 Starting small is a sensible way to build long-term confidence. Keep these essential principles in mind:
 
@@ -122,7 +122,7 @@ Starting small is a sensible way to build long-term confidence. Keep these essen
 5. **Review Periodically:** Check your portfolio once or twice a year to ensure alignment with long-term financial targets.
 6. **Avoid Guaranteed-Return Claims:** Mutual fund returns are market-linked; reputable distributors and AMCs never promise fixed percentages.
 
-## 5. Your First SIP Starts With a Conversation
+## Your First SIP Starts With a Conversation
 
 The hardest part of investing is often taking that first step. You may be unsure which mutual fund suits your goals, how much you should invest, or where to begin. That is perfectly normal.
 

@@ -1,5 +1,19 @@
 [
   {
+    "slug": "equity-debt-hybrid-index-funds",
+    "title": "Equity, Debt, Hybrid and Index Funds Explained: A Beginner's Guide to Mutual Funds in India",
+    "seoTitle": "Equity, Debt, Hybrid & Index Funds Explained | Ace Capital",
+    "seoDescription": "Understand Equity, Debt, Hybrid, and Index mutual funds in India. Compare risk, returns, horizons, and choose the right fund category for your goals.",
+    "category": "Mutual Funds",
+    "date": "December 14, 2026",
+    "readTime": "10 min read",
+    "summary": "Not all mutual funds invest your money in the same way. Learn how Equity, Debt, Hybrid, and Index funds work in India, how they compare, and how to pick the right category for your goals.",
+    "author": "Ace Capital Enterprise",
+    "image": "/blog-equity-debt-hybrid-index.jpg",
+    "published": true,
+    "order": 1
+  },
+  {
     "slug": "how-to-choose-right-mutual-fund",
     "title": "How to Choose the Right Mutual Fund: 7 Things Beyond Past Returns",
     "seoTitle": "How to Choose Right Mutual Funds: 7 Rules | Ace Capital",
@@ -11,7 +25,7 @@
     "author": "Ace Capital Enterprise",
     "image": "/blog-how-to-choose-mutual-fund.png",
     "published": true,
-    "order": 1
+    "order": 2
   },
   {
     "slug": "sip-vs-lumpsum-which-suits-you",

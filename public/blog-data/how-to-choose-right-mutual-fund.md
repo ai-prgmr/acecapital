@@ -35,20 +35,20 @@ When you see a mutual fund advertising a "3-Year Return of 28% CAGR," that numbe
 
 Here is why relying exclusively on that figure leads investors astray:
 
-### 1. The Point-to-Point Illusion
+### The Point-to-Point Illusion
 Trailing returns are hypersensitive to their start and end dates. Suppose a fund had an extraordinary, speculative rally in Year 1 (+70%), but remained completely flat or lost value in Year 2 (-5%) and Year 3 (+2%). Because of that single outlier year, its 3-year CAGR still looks spectacular. In reality, an investor who entered two years ago made zero progress.
 
-### 2. The Inevitable Cycle of Mean Reversion
+### The Inevitable Cycle of Mean Reversion
 No single investment style (growth, value, momentum, dividend yield) or market cap segment (large, mid, small) dominates forever. When a fund tops performance charts, it is usually because its underlying sector bets (such as IT in 2020, Manufacturing in 2023, or PSU themes in 2024) were in a cyclical bubble. When market cycles rotate, funds heavily tilted toward those winners experience sharp drawdowns.
 
-### 3. Hidden Risk Taking
+### Hidden Risk Taking
 Two funds can produce the exact same 18% return over five years, but achieve it through radically different risk paths:
 - **Fund Alpha:** Invests in stable, cash-generating large caps with high governance standards, never experiencing a drawdown worse than 12%.
 - **Fund Beta:** Takes massive sector bets in illiquid small caps, borrows leverage via derivatives, and plunges 35% during corrections.
 
 Looking only at trailing CAGR completely blinds you to the risk the fund manager took to generate that number.
 
-### 4. Category Distortion
+### Category Distortion
 Comparing a small-cap fund delivering 30% against a balanced advantage fund delivering 14% is an apples-to-oranges mistake. A higher return from a higher-risk category does not make it a "better" fund—it merely means the investor took on exponential volatility that could wipe out short-term savings.
 
 ---
@@ -157,15 +157,15 @@ The **Sortino Ratio** isolates and evaluates only negative deviation. A fund wit
 
 Every mutual fund carries operational costs that are adjusted daily within its Net Asset Value (NAV). Understanding how these costs work—and what value you receive in return—helps you evaluate a scheme objectively.
 
-#### 1. Total Expense Ratio (TER)
+#### Total Expense Ratio (TER)
 The **Total Expense Ratio (TER)** is the annual percentage fee charged by the Asset Management Company (AMC) to cover fund management, compliance, auditing, administrative overhead, and distribution. Rather than focusing solely on the lowest fee, investors should evaluate **net returns** (all published mutual fund returns are already net of TER) alongside the quality of fund management and advisory support.
 
-#### 2. Direct Plans vs. Regular Plans: What Is the Difference?
+#### Direct Plans vs. Regular Plans: What Is the Difference?
 Under SEBI guidelines, every mutual fund scheme offers two variants:
 - **Direct Plans:** Carry a lower expense ratio because there are no distributor commissions involved. These are designed for self-directed investors who have the time, quantitative tools, and financial discipline to research schemes, track quarterly factsheets, rebalance portfolios, and manage capital gains tax independently.
 - **Regular Plans:** Include a small distributor commission (paid by the AMC directly out of the TER, never billed separately as an invoice). This model is designed for investors who want personalized guidance from an **AMFI-registered mutual fund distributor (like Ace Capital, ARN-113576)** to structure asset allocation, prevent emotional panic-selling during crashes, eliminate overlapping funds, and conduct periodic portfolio health checks.
 
-#### 3. Portfolio Turnover Ratio (PTR)
+#### Portfolio Turnover Ratio (PTR)
 Check the scheme factsheet for the **Portfolio Turnover Ratio (PTR)**. A PTR of 20% means the fund manager replaces roughly 20% of the portfolio holdings each year (a patient, buy-and-hold approach). A PTR of 150% means the manager churns the entire portfolio 1.5 times a year. High churn incurs brokerage commissions, custodial transaction charges, and securities transaction tax (STT) inside the fund that do not appear in the headline TER.
 
 ---
@@ -241,12 +241,12 @@ A fund that consistently delivers an above-average 14–16% return across 80% of
 
 A mutual fund is ultimately a basket of underlying businesses. When you evaluate a fund, look directly under the hood at its monthly portfolio disclosure.
 
-#### 1. Top 10 Stock Concentration
+#### Top 10 Stock Concentration
 Examine how much capital is concentrated in the fund's top 10 holdings:
 - **Concentrated Portfolios (40% to 55% in top 10):** High-conviction strategy. If the manager picks right, returns can be explosive; if two top picks falter (e.g., corporate governance crisis or regulatory ban), the entire fund suffers.
 - **Diversified Portfolios (25% to 35% in top 10):** Smoother volatility, lower stock-specific risk, and more reliable downside protection.
 
-#### 2. Style Drift and Mandate Integrity
+#### Style Drift and Mandate Integrity
 SEBI's scheme categorization mandates strict asset allocation rules:
 - **Large Cap Fund:** Must invest at least 80% in top 100 stocks.
 - **Mid Cap Fund:** Must invest at least 65% in stocks ranked 101–250.
@@ -254,7 +254,7 @@ SEBI's scheme categorization mandates strict asset allocation rules:
 
 Beware of **style drift**—where a fund manager quietly takes off-mandate risks to boost returns (such as a large-cap fund holding 25% in risky mid-caps, or a value fund buying high-momentum tech stocks). Stick with managers who remain true to their stated investment philosophy.
 
-#### 3. The Retail Epidemic: Portfolio Overlap
+#### The Retail Epidemic: Portfolio Overlap
 One of the most dangerous mistakes retail investors make is buying too many funds. 
 
 When investors accumulate 12 to 20 mutual funds across different AMCs, they assume they are "well diversified." In reality, they have created an expensive, unmanageable index clone. 
@@ -267,17 +267,17 @@ If you own three different Large & Mid Cap funds, chances are **60% to 75% of th
 
 When you allocate to an active fund, you are trusting human capital and institutional risk management systems.
 
-#### 1. Process-Driven AMCs vs. Star-Manager Centric AMCs
+#### Process-Driven AMCs vs. Star-Manager Centric AMCs
 Always prefer AMCs that follow an institutional, **process-driven investment framework** over those built around a single "celebrity" fund manager:
 - In a **star-manager setup**, if the key manager resigns to join a rival fund house or start an AIF, the scheme's performance often disintegrates as the new manager re-aligns the portfolio.
 - In a **process-driven fund house** (with established research committees, proprietary stock filters, and strict risk guardrails), performance remains institutionalized and consistent across leadership transitions.
 
-#### 2. The Impact of AUM Size (Asset Under Management)
+#### The Impact of AUM Size (Asset Under Management)
 Bigger is not always better in mutual funds:
 - **In Large-Cap, Liquid, and Index Funds:** A massive AUM (₹40,000+ Crore) is an asset. It lowers expense ratios, tightens trading bid-ask spreads, and provides institutional stability.
 - **In Small-Cap and Micro-Cap Funds:** A massive AUM can become a serious curse. Small-cap companies have limited market liquidity. If a small-cap fund manages ₹40,000 Crore, the manager cannot easily deploy fresh inflows without driving up stock prices, and cannot exit positions during market crashes without triggering steep price collapses. Look for small-cap funds that proactively restrict lumpsum inflows to protect existing investors.
 
-#### 3. Fund Manager Mandate Tenure
+#### Fund Manager Mandate Tenure
 Has the current fund manager steered this fund for at least **3 to 5 years**, or did they take over three months ago? If a fund's stellar 5-year track record was achieved by a prior manager who has since left, looking at historical performance is completely irrelevant.
 
 ---
@@ -286,7 +286,7 @@ Has the current fund manager steered this fund for at least **3 to 5 years**, or
 
 Before entering any investment, you must know the exact terms, costs, and tax liabilities of exiting.
 
-#### 1. Capital Gains Tax Rules (Finance Act 2024 Regime)
+#### Capital Gains Tax Rules (Finance Act 2024 Regime)
 Your net in-hand returns depend heavily on the prevailing tax structure:
 
 <div class="my-8 overflow-hidden rounded-2xl border border-secondary/30 bg-surface-container-lowest p-5 sm:p-6 shadow-xs not-prose">
@@ -353,10 +353,10 @@ Your net in-hand returns depend heavily on the prevailing tax structure:
 
 *Note on SIPs (The FIFO Rule):* For monthly Systematic Investment Plans, **each individual installment is treated as an independent investment** with its own 12-month capital gains clock. Redemptions always operate on a First-In, First-Out (FIFO) basis.
 
-#### 2. Exit Loads
+#### Exit Loads
 An **Exit Load** is a fractional fee (typically 1.0%) charged by the fund house if you redeem units before a specified lock-in window (usually 365 days for equity funds, or 7 to 30 days for liquid/debt funds). Ensure you do not allocate short-term emergency funds into schemes carrying prolonged exit loads. Note that **ELSS (Equity Linked Savings Schemes)** under Section 80C carry a statutory, non-negotiable **3-year lock-in period**.
 
-#### 3. Liquidity & Redemption Settlement Cycles
+#### Liquidity & Redemption Settlement Cycles
 Indian mutual funds operate on standardized redemption settlement cycles:
 - **Equity Funds:** T+2 business days (funds reach your bank account two working days after placing the redemption).
 - **Debt Funds:** T+1 business day.

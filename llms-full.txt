@@ -16,6 +16,7 @@
 7. [Contact Channels & Regional Flagship Office](#7-contact-channels--regional-flagship-office)
     - [Gurugram & Delhi NCR Flagship Desk](#gurugram--delhi-ncr-flagship-desk)
 8. [Market Insights & Educational Articles](#8-market-insights--educational-articles)
+    - [Equity, Debt, Hybrid and Index Funds Explained: A Beginner's Guide to Mutual Funds in India](#equity-debt-hybrid-and-index-funds-explained-a-beginners-guide-to-mutual-funds-in-india)
     - [How to Choose the Right Mutual Fund: 7 Things Beyond Past Returns](#how-to-choose-the-right-mutual-fund-7-things-beyond-past-returns)
     - [How to Start a SIP in India: ₹500, KYC and Your First Installment](#how-to-start-a-sip-in-india-500-kyc-and-your-first-installment)
     - [SIP vs Lumpsum: Which Suits You Best?](#sip-vs-lumpsum-which-suits-you-best)
@@ -189,6 +190,18 @@ Ace Capital recruits quantitative researchers, high-frequency systems engineers,
 ---
 
 ## 8. Market Insights & Educational Articles
+
+### Equity, Debt, Hybrid and Index Funds Explained: A Beginner's Guide to Mutual Funds in India
+
+- **Article URL:** [https://acecapitalenterprise.com/blogs/equity-debt-hybrid-index-funds](https://acecapitalenterprise.com/blogs/equity-debt-hybrid-index-funds)
+
+A beginner-friendly guide explaining the four primary mutual fund categories in India and how investors can match them to their financial goals:
+
+1. **Equity Mutual Funds:** Invest predominantly in listed company shares (Large-Cap, Mid-Cap, Small-Cap, Flexi-Cap, Sectoral/Thematic) for long-term capital growth; market-linked with higher volatility.
+2. **Debt Mutual Funds:** Invest in fixed-income and money-market instruments (Liquid, Overnight, Short-Duration, Corporate Bond, Gilt); subject to interest-rate and credit risk, not guaranteed like bank FDs.
+3. **Hybrid Mutual Funds:** Combine equity and debt (Conservative, Aggressive, Balanced Advantage, Multi-Asset Allocation) within a single scheme to balance growth and stability.
+4. **Index Funds:** Passively managed funds replicating a market index (such as Nifty 50) with transparent holdings and lower tracking effort.
+5. **Selection Framework & Checklist:** 5-question self-assessment (goal, horizon, risk comfort, underlying portfolio, overall portfolio fit) plus Riskometer, Exit Load, and Portfolio Composition checks.
 
 ### How to Choose the Right Mutual Fund: 7 Things Beyond Past Returns
 

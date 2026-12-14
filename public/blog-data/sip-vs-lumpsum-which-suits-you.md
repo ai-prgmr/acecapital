@@ -25,7 +25,7 @@ Let us break down how SIP and Lumpsum investing work, compare them across market
 
 ---
 
-## 1. What Is a Systematic Investment Plan (SIP)?
+## What Is a Systematic Investment Plan (SIP)?
 
 A **Systematic Investment Plan (SIP)** is an investment vehicle offered by mutual funds that allows you to invest a predetermined sum of money at regular intervals (weekly, monthly, or quarterly) into a chosen mutual fund scheme.
 
@@ -54,7 +54,7 @@ You can evaluate category performance across rolling cycles using our live [Mutu
 
 ---
 
-## 2. What Is a Lumpsum Investment?
+## What Is a Lumpsum Investment?
 
 A **Lumpsum Investment** involves investing your entire investable capital in a mutual fund scheme in a single transaction.
 
@@ -76,7 +76,7 @@ However, lumpsum investing comes with a sharp psychological hurdle: **timing vul
 
 ---
 
-## 3. Side-by-Side Comparison: SIP vs Lumpsum
+## Side-by-Side Comparison: SIP vs Lumpsum
 
 Here is how both strategies compare across critical investment dimensions:
 
@@ -92,7 +92,7 @@ Here is how both strategies compare across critical investment dimensions:
 
 ---
 
-## 4. How Do They Perform in Different Market Scenarios?
+## How Do They Perform in Different Market Scenarios?
 
 To understand when each approach thrives, let us analyze three distinct market environments:
 
@@ -110,7 +110,7 @@ To understand when each approach thrives, let us analyze three distinct market e
 
 ---
 
-## 5. Have a Large Sum? Meet the Hybrid Strategy: STP
+## Have a Large Sum? Meet the Hybrid Strategy: STP
 
 What if you have ₹5 Lakhs, ₹10 Lakhs, or ₹50 Lakhs sitting in your bank account, but equity markets are trading at all-time highs and you fear an imminent correction?
 
@@ -174,7 +174,7 @@ If you want to configure an STP tailored to your capital size and time horizon, 
 
 ---
 
-## 6. Taxation Rules: SIP vs Lumpsum
+## Taxation Rules: SIP vs Lumpsum
 
 Understanding how India's capital gains tax regime applies to your investments is essential for planning redemptions:
 
@@ -191,7 +191,7 @@ Understanding how India's capital gains tax regime applies to your investments i
 
 ---
 
-## 7. Decision Matrix: Which Suits You?
+## Decision Matrix: Which Suits You?
 
 ### Choose a Systematic Investment Plan (SIP) if:
 - You earn a regular monthly salary or predictable recurring business income.
@@ -208,7 +208,7 @@ Understanding how India's capital gains tax regime applies to your investments i
 
 ---
 
-## 8. Frequently Asked Questions (FAQ)
+## Frequently Asked Questions (FAQ)
 
 ### Can I invest through both SIP and Lumpsum in the exact same mutual fund scheme?
 **Yes.** You can hold a single mutual fund folio and run an active monthly SIP while simultaneously injecting lumpsum top-ups whenever you have extra liquidity or spot market dips.
@@ -227,7 +227,7 @@ Look for funds with established track records across at least 5–7 years spanni
 
 ---
 
-## 9. Conclusion: Consistency Beats Perfection
+## Conclusion: Consistency Beats Perfection
 
 The debate between SIP and Lumpsum often leads to analysis paralysis. Investors spend months trying to divine the exact market top or bottom, keeping their hard-earned money idle in low-yielding bank accounts.
 
