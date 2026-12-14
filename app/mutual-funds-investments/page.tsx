@@ -4,13 +4,13 @@ import { combinedMutualFundsFAQs } from "./data"
 
 export const metadata: Metadata = {
   title: "Mutual Funds & Investments | ACE CAPITAL ENTERPRISE",
-  description: "Ace Capital Enterprise is a leading AMFI-registered mutual fund distributor ARN-113576 We help you invest in mutual funds and staying with you for the long run.",
+  description: "AMFI-registered Mutual Fund Distributor (ARN-113576) in Gurugram. We help you invest in mutual funds and stay with you for the long run.",
   alternates: {
     canonical: "/mutual-funds-investments",
   },
   openGraph: {
     title: "Mutual Funds & Investments | ACE CAPITAL",
-    description: "Ace Capital Enterprise is a leading AMFI-registered mutual fund distributor ARN-113576 We help you invest in mutual funds and staying with you for the long run.",
+    description: "AMFI-registered Mutual Fund Distributor (ARN-113576) in Gurugram. We help you invest in mutual funds and stay with you for the long run.",
     url: "https://acecapitalenterprise.com/mutual-funds-investments",
     siteName: "Ace Capital Enterprise",
     images: [
@@ -27,7 +27,7 @@ export const metadata: Metadata = {
   twitter: {
     card: "summary_large_image",
     title: "Mutual Funds & Investments | ACE CAPITAL",
-    description: "Ace Capital Enterprise is a leading AMFI-registered mutual fund distributor ARN-113576 We help you invest in mutual funds and staying with you for the long run.",
+    description: "AMFI-registered Mutual Fund Distributor (ARN-113576) in Gurugram. We help you invest in mutual funds and stay with you for the long run.",
     images: ["/logo-acecapital-enterprise.webp"],
   },
 }
