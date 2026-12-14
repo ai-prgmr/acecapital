@@ -11,12 +11,27 @@ import {
 } from "@/components/ui/carousel"
 import Image from "next/image"
 
-const carouselImages = [
-  "/images/homepage-carousel/slide-1.png",
-  "/images/homepage-carousel/slide-2.png",
-  "/images/homepage-carousel/slide-3.png",
-  "/images/homepage-carousel/slide-4.png",
-  "/images/homepage-carousel/slide-5.png",
+const carouselSlides = [
+  {
+    src: "/images/homepage-carousel/slide-1.png",
+    alt: "Ace Capital Enterprise — AMFI-registered mutual fund distributor in Gurugram and Delhi NCR",
+  },
+  {
+    src: "/images/homepage-carousel/slide-2.png",
+    alt: "Goal-based SIP and mutual fund wealth planning for families and professionals",
+  },
+  {
+    src: "/images/homepage-carousel/slide-3.png",
+    alt: "Dhan Setu mobile app and online mutual fund investment portal",
+  },
+  {
+    src: "/images/homepage-carousel/slide-4.png",
+    alt: "Dedicated NRI mutual fund distribution and FEMA-compliant portfolio support",
+  },
+  {
+    src: "/images/homepage-carousel/slide-5.png",
+    alt: "Interactive mutual fund screener and portfolio review desk in Gurugram",
+  },
 ]
 
 export function HomepageCarousel() {
@@ -31,12 +46,12 @@ export function HomepageCarousel() {
         className="w-full"
       >
         <CarouselContent>
-          {carouselImages.map((src, index) => (
+          {carouselSlides.map((slide, index) => (
             <CarouselItem key={index}>
               <div className="relative w-full aspect-21/9 md:aspect-21/7 max-h-150">
                 <Image
-                  src={src}
-                  alt={`Slide ${index + 1}`}
+                  src={slide.src}
+                  alt={slide.alt}
                   fill
                   className="object-cover"
                   priority={index === 0}

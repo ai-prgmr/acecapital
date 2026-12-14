@@ -17,7 +17,7 @@ export default function Footer() {
             </Link>
           </div>
           <p className="font-body-md text-on-surface-variant leading-relaxed">
-            Ace Capital Enterprise is dedicated to advancing the art and science of trading. As a proprietary trading firm, we exclusively trade the firm's capital, ensuring that our efforts are wholly concentrated on enhancing our quantitative systems and investment strategies.
+            Ace Capital Enterprise is an AMFI-registered Mutual Fund Distributor (ARN-113576) based in Gurugram, Delhi NCR, helping individuals, families, and NRIs build disciplined, goal-based mutual fund portfolios, alongside an in-house quantitative proprietary trading desk.
           </p>
           <div className="flex gap-4">
             <a
