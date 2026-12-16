@@ -5,14 +5,14 @@ import InvestmentGoals from "@/components/InvestmentGoals"
 import { HomepageCarousel } from "@/components/HomepageCarousel"
 import Image from "next/image"
 export const metadata: Metadata = {
-  title: "ACE CAPITAL ENTERPRISE | Leading Mutual Fund Distributor",
-  description: "Ace Capital Enterprise is a leading AMFI-registered mutual fund distributor ARN-113576 We help you invest in mutual funds and staying with you for the long run.",
+  title: "Mutual Fund Distributor in Gurugram, Delhi NCR | ACE Capital",
+  description: "AMFI-registered Mutual Fund Distributor (ARN-113576) in Gurugram. We help you invest in mutual funds and stay with you for the long run.",
   alternates: {
     canonical: "/",
   },
   openGraph: {
-    title: "ACE CAPITAL ENTERPRISE | Leading Mutual Fund Distributor",
-    description: "Ace Capital Enterprise is a leading AMFI-registered mutual fund distributor ARN-113576 We help you invest in mutual funds and staying with you for the long run.",
+    title: "Mutual Fund Distributor in Gurugram, Delhi NCR | ACE Capital",
+    description: "AMFI-registered Mutual Fund Distributor (ARN-113576) in Gurugram. We help you invest in mutual funds and stay with you for the long run.",
     url: "https://acecapitalenterprise.com",
     siteName: "Ace Capital Enterprise",
     images: [
@@ -28,8 +28,8 @@ export const metadata: Metadata = {
   },
   twitter: {
     card: "summary_large_image",
-    title: "ACE CAPITAL ENTERPRISE | Leading Mutual Fund Distributor",
-    description: "Ace Capital Enterprise is a leading AMFI-registered mutual fund distributor ARN-113576 We help you invest in mutual funds and staying with you for the long run.",
+    title: "Mutual Fund Distributor in Gurugram, Delhi NCR | ACE Capital",
+    description: "AMFI-registered Mutual Fund Distributor (ARN-113576) in Gurugram. We help you invest in mutual funds and stay with you for the long run.",
     images: ["/logo-acecapital-enterprise.webp"],
   },
 }

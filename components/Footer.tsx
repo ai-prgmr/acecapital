@@ -21,7 +21,7 @@ export default function Footer() {
           </p>
           <div className="flex gap-4">
             <a
-              href="https://www.instagram.com/acecapitalent"
+              href="https://www.instagram.com/acecapitalenterprise/"
               target="_blank"
               rel="noopener noreferrer"
               className="w-10 h-10 border border-border rounded-sm flex items-center justify-center hover:text-[#E4405F] hover:border-[#E4405F] transition-all opacity-80 hover:opacity-100"
@@ -52,7 +52,7 @@ export default function Footer() {
               <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2" strokeLinecap="round" strokeLinejoin="round"><path d="M22.54 6.42a2.78 2.78 0 0 0-1.94-2C18.88 4 12 4 12 4s-6.88 0-8.6.46a2.78 2.78 0 0 0-1.94 2A29 29 0 0 0 1 11.75a29 29 0 0 0 .46 5.33 2.78 2.78 0 0 0 1.94 2c1.72.46 8.6.46 8.6.46s6.88 0 8.6-.46a2.78 2.78 0 0 0 1.94-2 29 29 0 0 0 .46-5.33 29 29 0 0 0-.46-5.33z" /><polygon points="9.75 15.02 15.5 11.75 9.75 8.48 9.75 15.02" /></svg>
             </a>
             <a
-              href="https://www.linkedin.com/company/ace-capital-enterprise/"
+              href="https://www.linkedin.com/company/ace-capital-enterprises/"
               target="_blank"
               rel="noopener noreferrer"
               className="w-10 h-10 border border-border rounded-sm flex items-center justify-center hover:text-[#0A66C2] hover:border-[#0A66C2] transition-all opacity-80 hover:opacity-100"

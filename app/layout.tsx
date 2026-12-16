@@ -30,11 +30,11 @@ const jetbrainsMono = JetBrains_Mono({
 
 export const metadata: Metadata = {
   metadataBase: new URL("https://acecapitalenterprise.com"),
-  title: "ACE CAPITAL ENTERPRISE | Leading Mutual Fund Distributor",
-  description: "Ace Capital Enterprise is a leading AMFI-registered mutual fund distributor ARN-113576 We help you invest in mutual funds and staying with you for the long run.",
+  title: "Mutual Fund Distributor in Gurugram, Delhi NCR | ACE Capital",
+  description: "AMFI-registered Mutual Fund Distributor (ARN-113576) in Gurugram. We help you invest in mutual funds and stay with you for the long run.",
   openGraph: {
-    title: "ACE CAPITAL ENTERPRISE | Leading Mutual Fund Distributor",
-    description: "Ace Capital Enterprise is a leading AMFI-registered mutual fund distributor ARN-113576 We help you invest in mutual funds and staying with you for the long run.",
+    title: "Mutual Fund Distributor in Gurugram, Delhi NCR | ACE Capital",
+    description: "AMFI-registered Mutual Fund Distributor (ARN-113576) in Gurugram. We help you invest in mutual funds and stay with you for the long run.",
     url: "https://acecapitalenterprise.com",
     siteName: "Ace Capital Enterprise",
     images: [
@@ -50,8 +50,8 @@ export const metadata: Metadata = {
   },
   twitter: {
     card: "summary_large_image",
-    title: "ACE CAPITAL ENTERPRISE | Leading Mutual Fund Distributor",
-    description: "Ace Capital Enterprise is a leading AMFI-registered mutual fund distributor ARN-113576 We help you invest in mutual funds and staying with you for the long run.",
+    title: "Mutual Fund Distributor in Gurugram, Delhi NCR | ACE Capital",
+    description: "AMFI-registered Mutual Fund Distributor (ARN-113576) in Gurugram. We help you invest in mutual funds and stay with you for the long run.",
     images: ["/logo-acecapital-enterprise.webp"],
   },
 }
@@ -116,10 +116,10 @@ export default function RootLayout({
                 "contactType": "customer service"
               },
               "sameAs": [
-                "https://www.instagram.com/acecapitalent",
+                "https://www.instagram.com/acecapitalenterprise/",
                 "https://x.com/acecapitalent",
                 "https://youtube.com/@acecapitalenterprise?si=kxXjdN6WXwNZHzN7",
-                "https://www.linkedin.com/company/ace-capital-enterprise/"
+                "https://www.linkedin.com/company/ace-capital-enterprises/"
               ]
             })
           }}

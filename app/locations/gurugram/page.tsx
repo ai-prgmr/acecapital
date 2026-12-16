@@ -95,10 +95,10 @@ export default function GurugramLocationPage() {
         ],
         "sameAs": [
           gbpMapUrl,
-          "https://www.linkedin.com/company/ace-capital-enterprise/",
+          "https://www.linkedin.com/company/ace-capital-enterprises/",
           "https://x.com/acecapitalent",
           "https://youtube.com/@acecapitalenterprise?si=kxXjdN6WXwNZHzN7",
-          "https://www.instagram.com/acecapitalent",
+          "https://www.instagram.com/acecapitalenterprise/",
         ],
       },
       {
