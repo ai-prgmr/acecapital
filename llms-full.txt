@@ -16,6 +16,7 @@
 7. [Contact Channels & Regional Flagship Office](#7-contact-channels--regional-flagship-office)
     - [Gurugram & Delhi NCR Flagship Desk](#gurugram--delhi-ncr-flagship-desk)
 8. [Market Insights & Educational Articles](#8-market-insights--educational-articles)
+    - [Regular vs Direct Mutual Fund Plans, Explained Fairly](#regular-vs-direct-mutual-fund-plans-explained-fairly)
     - [Equity, Debt, Hybrid and Index Funds Explained: A Beginner's Guide to Mutual Funds in India](#equity-debt-hybrid-and-index-funds-explained-a-beginners-guide-to-mutual-funds-in-india)
     - [How to Choose the Right Mutual Fund: 7 Things Beyond Past Returns](#how-to-choose-the-right-mutual-fund-7-things-beyond-past-returns)
     - [How to Start a SIP in India: ₹500, KYC and Your First Installment](#how-to-start-a-sip-in-india-500-kyc-and-your-first-installment)
@@ -190,6 +191,17 @@ Ace Capital recruits quantitative researchers, high-frequency systems engineers,
 ---
 
 ## 8. Market Insights & Educational Articles
+
+### Regular vs Direct Mutual Fund Plans, Explained Fairly
+
+- **Article URL:** [https://acecapitalenterprise.com/blogs/regular-vs-direct-mutual-fund-plans](https://acecapitalenterprise.com/blogs/regular-vs-direct-mutual-fund-plans)
+
+An objective, balanced comparison of Regular and Direct mutual fund plans in India:
+
+1. **Structural Identity:** Both Direct and Regular plans belong to the exact same mutual fund scheme (same fund manager, portfolio, objective, and CAMS/KFintech custody).
+2. **Cost & Compensation:** Direct plans have a lower TER (no distributor commission). Regular plans include a small distributor commission paid by the AMC out of the TER—never billed separately to the investor—in exchange for ongoing guidance, portfolio reviews, and servicing.
+3. **Behavioral Discipline:** Highlights how avoiding portfolio overlap, chasing past returns, and panic-selling often impacts real-world returns more than small fee differences.
+4. **Switching Rules:** Switching between Regular and Direct is treated as a redemption + fresh purchase for capital gains tax (STCG/LTCG) and exit load purposes.
 
 ### Equity, Debt, Hybrid and Index Funds Explained: A Beginner's Guide to Mutual Funds in India
 
