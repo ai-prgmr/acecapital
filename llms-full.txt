@@ -16,6 +16,7 @@
 7. [Contact Channels & Regional Flagship Office](#7-contact-channels--regional-flagship-office)
     - [Gurugram & Delhi NCR Flagship Desk](#gurugram--delhi-ncr-flagship-desk)
 8. [Market Insights & Educational Articles](#8-market-insights--educational-articles)
+    - [ELSS and Tax Saving: Old vs New Tax Regime](#elss-and-tax-saving-old-vs-new-tax-regime)
     - [Regular vs Direct Mutual Fund Plans, Explained Fairly](#regular-vs-direct-mutual-fund-plans-explained-fairly)
     - [Equity, Debt, Hybrid and Index Funds Explained: A Beginner's Guide to Mutual Funds in India](#equity-debt-hybrid-and-index-funds-explained-a-beginners-guide-to-mutual-funds-in-india)
     - [How to Choose the Right Mutual Fund: 7 Things Beyond Past Returns](#how-to-choose-the-right-mutual-fund-7-things-beyond-past-returns)
@@ -191,6 +192,16 @@ Ace Capital recruits quantitative researchers, high-frequency systems engineers,
 ---
 
 ## 8. Market Insights & Educational Articles
+
+### ELSS and Tax Saving: Old vs New Tax Regime
+
+- **Article URL:** [https://acecapitalenterprise.com/blogs/elss-tax-saving-old-vs-new-tax-regime](https://acecapitalenterprise.com/blogs/elss-tax-saving-old-vs-new-tax-regime)
+
+A practical guide to Equity Linked Savings Schemes (ELSS) under India's Old and New Tax Regimes:
+
+1. **What ELSS Is:** Equity mutual funds investing at least 80% in equities with a mandatory 3-year lock-in period from each allotment date (each SIP installment has its own 3-year lock-in).
+2. **Tax Deduction Rules:** Eligible for up to ₹1.5 lakh combined deduction under the Old Tax Regime (Section 80C of Income-tax Act, 1961; Section 123 of Income-tax Act, 2025 for tax years from April 1, 2026). Not available under the New Tax Regime (Section 202).
+3. **Old vs New Regime Decision:** Investors can still invest in ELSS under the New Tax Regime for long-term equity growth and a 3-year lock-in, even without the tax deduction. Capital gains on redemption remain subject to prevailing equity mutual fund tax rules.
 
 ### Regular vs Direct Mutual Fund Plans, Explained Fairly
 
